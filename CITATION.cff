@@ -8,6 +8,7 @@ authors:
     affiliation: "Gulf Plan"
     website: "https://gulfplan.org"
 version: "2026-12-18"
+doi: "10.5281/zenodo.25459878"
 date-released: 2026-12-18
 url: "https://gulfplan.org/data/dubai-property-prices-by-area/"
 repository: "https://github.com/Chechetov/dubai-property-prices"
