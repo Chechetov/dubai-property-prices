@@ -54,8 +54,8 @@ segment; the threshold is the same for every row.
 
 ## How to cite
 
-> Gulf Plan, *Dubai property prices by area: registered sales, 1 January – 18 December 2026*,
-> https://gulfplan.org/data/dubai-property-prices-by-area/
+> Chechetov, A. (2026). *Dubai property prices by area:
+> registered sales, 1 January – 18 December 2026*. Gulf Plan. https://gulfplan.org/data/dubai-property-prices-by-area/
 
 ## Source and licence
 

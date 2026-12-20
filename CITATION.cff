@@ -3,7 +3,9 @@ message: "If you use this dataset, please cite it as below."
 type: dataset
 title: "Dubai property prices by area: registered sales, 1 January – 18 December 2026"
 authors:
-  - name: "Gulf Plan"
+  - given-names: "Alexander"
+    family-names: "Chechetov"
+    affiliation: "Gulf Plan"
     website: "https://gulfplan.org"
 version: "2026-12-18"
 date-released: 2026-12-18
