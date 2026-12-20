@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use this dataset, please cite it as below."
+type: dataset
+title: "Dubai property prices by area: registered sales, 1 January – 18 December 2026"
+authors:
+  - name: "Gulf Plan"
+    website: "https://gulfplan.org"
+version: "2026-12-18"
+date-released: 2026-12-18
+url: "https://gulfplan.org/data/dubai-property-prices-by-area/"
+repository: "https://github.com/Chechetov/dubai-property-prices"
+license: CC-BY-4.0
+keywords:
+  - Dubai
+  - real estate
+  - property prices
+  - Dubai Land Department
+  - open data
